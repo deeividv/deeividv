@@ -1,15 +1,14 @@
+<img src="./assets/Audrey Hepburn Reaction.gif" width="175" align="left"/>
+
 <h1>👋 𝙒𝙝𝙤'𝙨 𝙩𝙝𝙚𝙧𝙚?</h1>
 
-<p align="center">
+<p>
 <a href="https://www.instagram.com/deeividv"><img src="https://img.shields.io/badge/Instagram-0d1117?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
 <a href="https://github.com/deeividv"><img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="mailto:davidecontrerasv05@gmail.com"><img src="https://img.shields.io/badge/Correo-0d1117?style=flat-square&logo=gmail&logoColor=white" alt="Correo"/></a>
 </p>
 
-## ­­­­ㅤ
-<p align="center">
-<img src="./assets/Audrey Hepburn Reaction.gif" width="175"/>
-</p>
+<br clear="left"/>
 
 ##
 &nbsp;<div align="center">
