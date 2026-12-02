@@ -1,4 +1,4 @@
-<img src="./assets/Audrey Hepburn Reaction.gif" width="175" align="left"/>
+<img src="./assets/Audrey Hepburn Reaction.gif" width="175" align="left" hspace="20"/>
 
 <h1>👋 𝙒𝙝𝙤'𝙨 𝙩𝙝𝙚𝙧𝙚?</h1>
 
