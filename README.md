@@ -1,12 +1,9 @@
 <h1>👋 𝙒𝙝𝙤'𝙨 𝙩𝙝𝙚𝙧𝙚?</h1>
 
 <p align="center">
-  <a href="https://www.instagram.com/deeividv">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://github.com/deeividv">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+<a href="https://www.instagram.com/deeividv"><img src="https://img.shields.io/badge/Instagram-0d1117?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://github.com/deeividv"><img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:davidecontrerasv05@gmail.com"><img src="https://img.shields.io/badge/Correo-0d1117?style=flat-square&logo=gmail&logoColor=white" alt="Correo"/></a>
 </p>
 
 ## ­­­­ㅤ
@@ -23,7 +20,7 @@
 
 ## Tecnologías y Herramientas
 
-<table align="center">
+<table>
   <tr>
     <td align="center"><b>Lenguajes</b></td>
     <td>
